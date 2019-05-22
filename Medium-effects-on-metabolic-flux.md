@@ -19,3 +19,5 @@ for all 20 reactions:
 end
 ```
 
+### Notes:
+  * Need to get experimentally validated substrate uptake rates from literature
